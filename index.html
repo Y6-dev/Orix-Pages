@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Landing Pages | Startup Tech</title>
+  <meta name="description" content="نصمم صفحات هبوط ذكية بالذكاء الاصطناعي تساعدك على جذب العملاء بشكل أسرع وتحويل الزيارات إلى طلبات حقيقية." />
+  <meta name="theme-color" content="#0b1020" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-slate-950 text-white antialiased overflow-x-hidden">
+  <div id="bg-canvas"></div>
+
+  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass mt-3 rounded-2xl border border-white/10">
+        <div class="flex items-center justify-between px-4 sm:px-6 py-3">
+          <a href="#hero" class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-400/20 border border-emerald-300/20 flex items-center justify-center">
+              <i class="fa-solid fa-wand-magic-sparkles text-emerald-300"></i>
+            </div>
+            <div>
+              <div class="font-extrabold tracking-tight text-base sm:text-lg" data-i18n="brand">AI Landing Pages</div>
+              <div class="text-xs text-slate-400" data-i18n="brandSub">Startup-ready growth pages</div>
+            </div>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+            <a href="#features" class="hover:text-white transition" data-i18n="navFeatures">المميزات</a>
+            <a href="#process" class="hover:text-white transition" data-i18n="navProcess">كيف نعمل</a>
+            <a href="#order" class="hover:text-white transition" data-i18n="navOrder">اطلب الآن</a>
+            <a href="#footer" class="hover:text-white transition" data-i18n="navContact">تواصل</a>
+          </nav>
+
+          <div class="flex items-center gap-3">
+            <button id="langToggle" class="btn-secondary text-sm px-4 py-2 rounded-xl">
+              English
+            </button>
+            <a href="#order" class="hidden sm:inline-flex btn-primary px-4 py-2 rounded-xl text-sm font-semibold" data-i18n="headerCta">ابدأ مشروعك</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="relative min-h-screen flex items-center pt-28 sm:pt-32">
+      <div class="absolute inset-0 hero-grid"></div>
+      <div class="absolute inset-0 hero-glow"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="grid lg:grid-cols-2 gap-10 xl:gap-16 items-center">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-400/20 bg-emerald-400/10 text-emerald-300 text-xs sm:text-sm mb-6" data-aos="fade-up">
+              <i class="fa-solid fa-bolt"></i>
+              <span data-i18n="heroBadge">صفحات هبوط أسرع. قرارات أذكى. نتائج أوضح.</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl xl:text-7xl font-extrabold leading-tight tracking-tight mb-6" data-aos="fade-up" data-aos-delay="50" data-i18n="heroTitle">
+              خَلّي أول انطباع عن مشروعك
+              <span class="text-gradient block mt-2">يشتغل لصالح المبيعات</span>
+            </h1>
+
+            <p class="text-slate-300 text-lg sm:text-xl leading-8 mb-8 max-w-xl" data-aos="fade-up" data-aos-delay="100" data-i18n="heroDesc">
+              نصمم لك Landing Page ذكية بأسلوب Startup حديث، تجمع بين سرعة التنفيذ، منطق الذكاء الاصطناعي، وكتابة تسويقية إنسانية تخلي الزائر يفهم القيمة ويأخذ خطوة.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 mb-8" data-aos="fade-up" data-aos-delay="150">
+              <a href="#order" class="btn-primary px-6 py-4 rounded-2xl font-semibold text-center" data-i18n="heroPrimaryCta">اطلب صفحتك الآن</a>
+              <a href="https://wa.me/201113229079" target="_blank" rel="noopener noreferrer" class="btn-secondary px-6 py-4 rounded-2xl font-semibold text-center">
+                <span data-i18n="heroSecondaryCta">تحدث عبر واتساب</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="stat-card">
+                <div class="stat-value">3x</div>
+                <div class="stat-label" data-i18n="stat1">سرعة إطلاق أعلى</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">24/7</div>
+                <div class="stat-label" data-i18n="stat2">صفحة تبيع بدون توقف</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">AI</div>
+                <div class="stat-label" data-i18n="stat3">منطق مبني على البيانات</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative" data-aos="zoom-in" data-aos-delay="150">
+            <div class="floating-card card-hero">
+              <div class="card-hero-header">
+                <div class="flex items-center gap-2">
+                  <span class="dot bg-rose-400"></span>
+                  <span class="dot bg-amber-400"></span>
+                  <span class="dot bg-emerald-400"></span>
+                </div>
+                <span class="text-xs text-slate-400">startup-growth.ai</span>
+              </div>
+
+              <div class="p-5 sm:p-7">
+                <div class="glass rounded-2xl p-5 border border-white/10 mb-4">
+                  <div class="text-xs uppercase tracking-[0.25em] text-emerald-300 mb-3" data-i18n="mockTag">Live conversion system</div>
+                  <h3 class="text-2xl sm:text-3xl font-bold leading-tight mb-3" data-i18n="mockTitle">واجهة ذكية تقنع العميل بسرعة</h3>
+                  <p class="text-slate-300 leading-7" data-i18n="mockDesc">هيكل واضح، رسالة قوية، وتسلسل محتوى يخلي المستخدم يعرف لماذا يشتري منك الآن، وليس لاحقًا.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div class="mini-panel">
+                    <div class="mini-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div>
+                      <div class="mini-title" data-i18n="mini1Title">Offer Clarity</div>
+                      <div class="mini-text" data-i18n="mini1Text">يوصل القيمة في ثوانٍ</div>
+                    </div>
+                  </div>
+                  <div class="mini-panel">
+                    <div class="mini-icon"><i class="fa-solid fa-brain"></i></div>
+                    <div>
+                      <div class="mini-title" data-i18n="mini2Title">AI Logic</div>
+                      <div class="mini-text" data-i18n="mini2Text">ترتيب مدروس حسب نية العميل</div>
+                    </div>
+                  </div>
+                  <div class="mini-panel">
+                    <div class="mini-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <div>
+                      <div class="mini-title" data-i18n="mini3Title">Scalable Layout</div>
+                      <div class="mini-text" data-i18n="mini3Text">جاهز للتوسع والتعديل</div>
+                    </div>
+                  </div>
+                  <div class="mini-panel">
+                    <div class="mini-icon"><i class="fa-solid fa-paper-plane"></i></div>
+                    <div>
+                      <div class="mini-title" data-i18n="mini4Title">Fast Launch</div>
+                      <div class="mini-text" data-i18n="mini4Text">من الفكرة للتنفيذ بسرعة</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="section-kicker" data-aos="fade-up" data-i18n="featuresKicker">لماذا هذا النوع من الصفحات هو المستقبل؟</span>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="50" data-i18n="featuresTitle">مصممة لتوفر وقتك، وتوضح رسالتك، وتقرّب العميل من القرار</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="feature-card" data-aos="fade-up">
+            <div class="feature-icon"><i class="fa-solid fa-gauge-high"></i></div>
+            <h3 class="feature-title" data-i18n="feature1Title">Speed</h3>
+            <p class="feature-text" data-i18n="feature1Desc">بدل ما تضيع وقتك في صفحات معقدة، تحصل على صفحة مركزة وسريعة الإطلاق، جاهزة لالتقاط العملاء من أول زيارة.</p>
+          </article>
+
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-icon"><i class="fa-solid fa-crosshairs"></i></div>
+            <h3 class="feature-title" data-i18n="feature2Title">Precision</h3>
+            <p class="feature-text" data-i18n="feature2Desc">كل جزء في الصفحة له هدف: شد الانتباه، توضيح العرض، تقليل التردد، ودفع الزائر لاتخاذ الإجراء المناسب.</p>
+          </article>
+
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-icon"><i class="fa-solid fa-microchip"></i></div>
+            <h3 class="feature-title" data-i18n="feature3Title">AI Logic</h3>
+            <p class="feature-text" data-i18n="feature3Desc">نستخدم منطق ذكاء اصطناعي في ترتيب المحتوى وصياغته، لكن النتيجة النهائية تظل إنسانية، واضحة، ومقنعة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="py-20 sm:py-28 border-y border-white/5 bg-white/[0.02]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="section-kicker" data-aos="fade-up" data-i18n="processKicker">خطوات التنفيذ</span>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="50" data-i18n="processTitle">مسار بسيط وسريع من الفكرة إلى صفحة جاهزة للبيع</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="process-card" data-aos="fade-up">
+            <div class="process-number">01</div>
+            <h3 class="process-title" data-i18n="process1Title">نفهم مشروعك</h3>
+            <p class="process-text" data-i18n="process1Desc">نجمع تفاصيل خدمتك، جمهورك، وعرضك الأساسي، حتى نبني الصفحة على أساس واضح وليس تخمين.</p>
+          </div>
+          <div class="process-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="process-number">02</div>
+            <h3 class="process-title" data-i18n="process2Title">نصمم الرسالة</h3>
+            <p class="process-text" data-i18n="process2Desc">نرتب الهيكل ونكتب المحتوى بشكل يساعد الزائر على فهم القيمة بسرعة والثقة في قرار التواصل أو الشراء.</p>
+          </div>
+          <div class="process-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="process-number">03</div>
+            <h3 class="process-title" data-i18n="process3Title">نطلق الصفحة</h3>
+            <p class="process-text" data-i18n="process3Desc">تستلم صفحة جاهزة، متجاوبة، أنيقة، وقابلة للتعديل والتوسع مع تطور مشروعك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="py-20 sm:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 items-start">
+          <div>
+            <span class="section-kicker" data-aos="fade-up" data-i18n="orderKicker">ابدأ الآن</span>
+            <h2 class="section-title mb-6" data-aos="fade-up" data-aos-delay="50" data-i18n="orderTitle">احجز صفحة تخدم مبيعاتك بدل ما تكون مجرد شكل جميل</h2>
+            <p class="text-slate-300 text-lg leading-8 max-w-xl" data-aos="fade-up" data-aos-delay="100" data-i18n="orderDesc">
+              عبّي النموذج وسنراجع احتياجك ونرتب لك أفضل بداية. كلما كانت التفاصيل أوضح، كانت النتيجة أسرع وأدق.
+            </p>
+
+            <div class="mt-8 grid sm:grid-cols-2 gap-4" data-aos="fade-up" data-aos-delay="150">
+              <div class="info-chip">
+                <i class="fa-solid fa-shield-heart"></i>
+                <span data-i18n="info1">تصميم احترافي قابل للتطوير</span>
+              </div>
+              <div class="info-chip">
+                <i class="fa-solid fa-envelope-open-text"></i>
+                <span data-i18n="info2">استقبال الطلبات عبر EmailJS</span>
+              </div>
+              <div class="info-chip">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <span data-i18n="info3">متجاوبة من الموبايل إلى 4K</span>
+              </div>
+              <div class="info-chip">
+                <i class="fa-solid fa-language"></i>
+                <span data-i18n="info4">تبديل عربي / English بضغطة</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass rounded-3xl p-5 sm:p-7 border border-white/10 shadow-2xl shadow-emerald-500/10" data-aos="fade-left">
+            <form id="orderForm" class="space-y-5" novalidate>
+              <div>
+                <label for="name" class="form-label" data-i18n="labelName">الاسم</label>
+                <input id="name" name="name" type="text" class="form-input" />
+                <p class="error-message" id="nameError"></p>
+              </div>
+
+              <div>
+                <label for="email" class="form-label" data-i18n="labelEmail">البريد الإلكتروني</label>
+                <input id="email" name="email" type="email" class="form-input" />
+                <p class="error-message" id="emailError"></p>
+              </div>
+
+              <div>
+                <label for="details" class="form-label" data-i18n="labelDetails">تفاصيل المشروع</label>
+                <textarea id="details" name="details" rows="5" class="form-input resize-none"></textarea>
+                <p class="error-message" id="detailsError"></p>
+              </div>
+
+              <div>
+                <label for="budget" class="form-label" data-i18n="labelBudget">الميزانية التقريبية</label>
+                <input id="budget" name="budget" type="text" class="form-input" />
+                <p class="error-message" id="budgetError"></p>
+              </div>
+
+              <button type="submit" id="submitBtn" class="btn-primary w-full px-6 py-4 rounded-2xl font-semibold">
+                <span data-i18n="submitBtn">إرسال الطلب</span>
+              </button>
+
+              <p id="formStatus" class="text-sm min-h-[24px] text-slate-300"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/201113229079" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <footer id="footer" class="pt-8 pb-14 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass rounded-3xl p-6 sm:p-8 border border-white/10">
+        <div class="flex flex-col md:flex-row justify-between gap-8 items-start md:items-center">
+          <div>
+            <h3 class="text-2xl font-bold mb-2" data-i18n="footerTitle">جاهز تحوّل فكرتك إلى صفحة تبيع؟</h3>
+            <p class="text-slate-400 max-w-2xl" data-i18n="footerDesc">عدّل النصوص، اربط EmailJS، وغير الروابط الخاصة بك، وستكون الصفحة جاهزة للانطلاق.</p>
+          </div>
+
+          <div class="flex items-center gap-4 text-xl">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
