@@ -151,9 +151,9 @@ const translations = {
   }
 };
 
-const EMAILJS_PUBLIC_KEY = "qVaa7GJPKtggiEfmM";
-const EMAILJS_SERVICE_ID = "service_24hpx5s";
-const EMAILJS_TEMPLATE_ID = "template_r1iyvhn";
+const EMAILJS_PUBLIC_KEY = "1LhuAKukk7yuiyrsm";
+const EMAILJS_SERVICE_ID = "service_q7tlxot";
+const EMAILJS_TEMPLATE_ID = "template_sdb31s6";
 
 const htmlEl = document.documentElement;
 const langToggle = document.getElementById("langToggle");
